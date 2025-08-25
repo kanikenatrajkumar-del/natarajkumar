@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KANIKE NATARAJKUMAR - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">KN</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#summary" class="nav-link">Summary</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">KANIKE NATARAJKUMAR</span></h1>
+                <p class="hero-subtitle">AI & Data Analysis Specialist | Java | Python | HTML | SQL</p>
+                <p class="hero-description">Transforming raw data into reliable models, clear dashboards, and actionable insights.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="mailto:kanikenatrajkumar@gmail.com" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img id="profilePhoto" src="img1.jpg" alt="Profile photo" class="profile-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="profile-placeholder" style="display:none;">
+                    <i class="fas fa-user"></i>
+                </div>
+                <button id="changePhotoBtn" class="change-photo-btn" type="button"><i class="fas fa-camera"></i> Change Photo</button>
+                <input id="profileInput" type="file" accept="image/*" style="display:none;" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Summary Section -->
+    <section id="summary" class="summary">
+        <div class="container">
+            <h2 class="section-title">Professional Summary</h2>
+            <div class="summary-slider" id="summarySlider">
+                <div class="summary-slide active">
+                    <div class="summary-content">
+                        <p class="summary-text">AI and Data Analysis specialist with hands-on experience building data pipelines, training predictive models, and automating reporting workflows. Skilled in Python, Java, SQL, and front-end fundamentals (HTML) to deliver end-to-end solutions—from data ingestion and feature engineering to model deployment and dashboarding. Adept at translating complex datasets into clear visual narratives and business-ready insights, enabling faster decisions and measurable impact across stakeholders.</p>
+                        <ul class="achievements">
+                            <li>Improved forecasting accuracy by 18% using feature engineering and scikit-learn models.</li>
+                            <li>Automated weekly reporting, reducing manual effort by 10+ hours per month.</li>
+                            <li>Built executive dashboards that increased insight adoption by 25% across teams.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="summary-slide">
+                    <div class="summary-content">
+                        <p class="summary-text">B.Tech student at St. John's College of Engineering and Technology with expertise in Java, HTML, and Python. Hands-on experience as an AI Data Quality Analyst, ensuring accuracy and reliability of datasets for analytical and AI-based applications. Passionate about leveraging programming and problem-solving skills to contribute to innovative projects while continuously enhancing technical expertise.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="summary-controls">
+                <button class="summary-prev" id="summaryPrev" aria-label="Previous summary"><i class="fas fa-chevron-left"></i></button>
+                <div class="summary-dots" id="summaryDots">
+                    <button class="dot active" data-index="0" aria-label="Go to summary 1"></button>
+                    <button class="dot" data-index="1" aria-label="Go to summary 2"></button>
+                </div>
+                <button class="summary-next" id="summaryNext" aria-label="Next summary"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a dedicated and passionate developer with a strong foundation in modern web technologies. I love turning complex problems into simple, beautiful, and intuitive solutions.</p>
+                    <p>With expertise in both frontend and backend development, I create seamless user experiences and robust applications that make a difference.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">HTML5</div>
+                        <div class="skill-item">CSS3</div>
+                        <div class="skill-item">JavaScript</div>
+                        <div class="skill-item">React.js</div>
+                        <div class="skill-item">Vue.js</div>
+                        <div class="skill-item">Bootstrap</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Node.js</div>
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">Java</div>
+                        <div class="skill-item">PHP</div>
+                        <div class="skill-item">Express.js</div>
+                        <div class="skill-item">Django</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Database</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">MySQL</div>
+                        <div class="skill-item">MongoDB</div>
+                        <div class="skill-item">PostgreSQL</div>
+                        <div class="skill-item">Redis</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Git</div>
+                        <div class="skill-item">Docker</div>
+                        <div class="skill-item">AWS</div>
+                        <div class="skill-item">Figma</div>
+                        <div class="skill-item">VS Code</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-stack e-commerce solution with user authentication, payment integration, and admin dashboard.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>A responsive task management application with real-time updates and team collaboration features.</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Firebase</span>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Data Analytics Dashboard</h3>
+                        <p>Interactive dashboard for data visualization with charts, filters, and real-time data processing.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>I'm always interested in new opportunities and exciting projects. Feel free to reach out!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span><a href="mailto:kanikenatrajkumar@gmail.com">kanikenatrajkumar@gmail.com</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span><a href="tel:+919121420535">+91-9121420535</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <span><a href="https://linkedin.com/in/natarajkumar-kanike-a7b90733b" target="_blank" rel="noopener">linkedin.com/in/natarajkumar-kanike-a7b90733b</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>H.No: 1-96, Gudikal, Yemmiganur, Mandal, Kurnool District, Andhra Pradesh - 518360</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/natarajkumar-kanike-a7b90733b" target="_blank" rel="noopener" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 KANIKE NATARAJKUMAR. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Profile photo change prompt
+        const changePhotoBtn = document.getElementById('changePhotoBtn');
+        const profileInput = document.getElementById('profileInput');
+        const profilePhoto = document.getElementById('profilePhoto');
+        const placeholder = profilePhoto.nextElementSibling;
+
+        // Load saved photo from localStorage if exists
+        try {
+            const savedPhoto = localStorage.getItem('profilePhotoDataUrl');
+            if (savedPhoto) {
+                profilePhoto.src = savedPhoto;
+                profilePhoto.style.display = 'block';
+                if (placeholder) placeholder.style.display = 'none';
+            }
+        } catch (e) {}
+
+        changePhotoBtn.addEventListener('click', () => profileInput.click());
+        profileInput.addEventListener('change', (event) => {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            if (!file.type.startsWith('image/')) {
+                alert('Please select an image file.');
+                return;
+            }
+            const reader = new FileReader();
+            reader.onload = () => {
+                const dataUrl = reader.result;
+                profilePhoto.src = dataUrl;
+                profilePhoto.style.display = 'block';
+                if (placeholder) placeholder.style.display = 'none';
+                try { localStorage.setItem('profilePhotoDataUrl', dataUrl); } catch (e) {}
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // Summary slider logic
+        const slider = document.getElementById('summarySlider');
+        const slides = Array.from(slider.querySelectorAll('.summary-slide'));
+        const prevBtn = document.getElementById('summaryPrev');
+        const nextBtn = document.getElementById('summaryNext');
+        const dotsWrap = document.getElementById('summaryDots');
+        const dots = Array.from(dotsWrap.querySelectorAll('.dot'));
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach((s, i) => s.classList.toggle('active', i === index));
+            dots.forEach((d, i) => d.classList.toggle('active', i === index));
+            currentIndex = index;
+        }
+
+        prevBtn.addEventListener('click', () => {
+            const nextIndex = (currentIndex - 1 + slides.length) % slides.length;
+            showSlide(nextIndex);
+        });
+
+        nextBtn.addEventListener('click', () => {
+            const nextIndex = (currentIndex + 1) % slides.length;
+            showSlide(nextIndex);
+        });
+
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const idx = parseInt(dot.getAttribute('data-index'));
+                showSlide(idx);
+            });
+        });
+    </script>
+</body>
+</html>
